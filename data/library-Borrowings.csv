@@ -1,0 +1,7 @@
+ID,book_ID,user_ID,borrowDate,dueDate,returnDate,status
+7a8b9c0d-1e2f-3a4b-5c6d-7e8f9a0b1c2d,0e6c8b9a-1c3d-4e5f-6a7b-8c9d0e1f2a3b,0e6c8b9a-1c3d-4e5f-6a7b-8c9d0e1f2a3c,2024-07-01,2024-07-15,2024-07-14,2
+8b9c0d1e-2f3a-4b5c-6d7e-8f9a0b1c2d3e,2d3e4f5a-6b7c-8d9e-0f1a-2b3c4d5e6f7a,1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6e,2024-07-10,2024-07-24,,1
+9c0d1e2f-3a4b-5c6d-7e8f-9a0b1c2d3e4f,4a5b6c7d-8e9f-0a1b-2c3d-4e5f6a7b8c9d,0e6c8b9a-1c3d-4e5f-6a7b-8c9d0e1f2a3c,2024-06-01,2024-06-15,,3
+a0b1c2d3-e4f5-6a7b-8c9d-0e1f2a3b4c5d,1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d,3f4a5b6c-7d8e-9f0a-1b2c-3d4e5f6a7b8d,2024-07-20,2024-08-03,,1
+b1c2d3e4-f5a6-7b8c-9d0e-1f2a3b4c5d6e,0e6c8b9a-1c3d-4e5f-6a7b-8c9d0e1f2a3b,2d3e4f5a-6b7c-8d9e-0f1a-2b3c4d5e6f7b,2024-07-22,2024-08-05,,1
+c2d3e4f5-a6b7-8c9d-0e1f-2a3b4c5d6e7f,6c7d8e9f-0a1b-2c3d-4e5f-6a7b8c9d0e1f,1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6e,2024-07-25,2024-08-08,,1

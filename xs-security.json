@@ -1,0 +1,48 @@
+{
+  "xsappname": "librarymanagementsystem",
+  "tenant-mode": "dedicated",
+  "description": "Security profile of Library Management System",
+  "scopes" : [
+    {
+      "name" : "$XSAPPNAME.Patron",
+      "description" : "Patron Access Scope"
+    },
+    {
+      "name" : "$XSAPPNAME.Staff",
+      "description" : "Staff Access Scope"
+    },
+    {
+      "name" : "$XSAPPNAME.Automation",
+      "description" : "Automation Job Scope",
+      "grant-as-authority-to-apps" : [ "$XSAPPNAME(application, libraryjobconsumer)"]
+    }
+  ],
+  "role-templates" : [
+    {
+      "name": "Patron",
+      "description": "Library Patron Role",
+      "scope-references": [
+        "$XSAPPNAME.Patron"
+      ]
+    },
+    {
+      "name": "Staff",
+      "description": "Library Staff Role",
+      "scope-references": [
+        "$XSAPPNAME.Staff"
+      ]
+    }
+  ],
+  "role-collections" :[
+    {
+      "name" : "LibraryStaff",
+      "description" : "Library Staff Role Collection",
+      "role-template-references" : ["$XSAPPNAME.Staff"]
+    },
+    {
+      "name" : "Patron",
+      "description" : "Patron Role Collection",
+      "role-template-references" : ["$XSAPPNAME.Patron"]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+### read all borrowrings
+GET http://localhost:4004/odata/v4/library/Borrowings
+
+### read all books
+GET http://localhost:4004/odata/v4/library/Books
+
+### get single book
+GET http://localhost:4004/odata/v4/library/Books(ID=book001,IsActiveEntity=true)
+
+### Create borrowing
+POST http://localhost:4004/odata/v4/library/Borrowings
+Content-Type: application/json
+
+ {
+    "book_ID": "book_001",
+    "user_ID": "user_001",
+    "borrowDate": "2024-07-29"
+}
+
+### Update borrowing
+PUT http://localhost:4004/odata/v4/library/Borrowings/borrow_002
+Content-Type: application/json
+
+{
+      "ID": "borrow_002",
+      "book_ID": "book_003",
+      "user_ID": "user_002",
+      "borrowDate": "2024-07-10",
+      "dueDate": "2024-07-24",
+      "returnDate": "2024-07-31",
+      "status": 1
+}
+
+### feeature control
+GET http://localhost:4004/odata/v4/library/FeatureControl
+

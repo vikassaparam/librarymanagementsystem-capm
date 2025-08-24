@@ -1,0 +1,6 @@
+ID,firstName,lastName,email,phoneNumber,userRole,isActive
+0e6c8b9a-1c3d-4e5f-6a7b-8c9d0e1f2a3c,John,Doe,john.doe@example.com,555-123-4567,1,TRUE
+1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6e,Jane,Smith,jane.smith@example.com,555-987-6543,1,TRUE
+2d3e4f5a-6b7c-8d9e-0f1a-2b3c4d5e6f7b,Alice,Jones,alice.jones@example.com,555-111-2222,2,TRUE
+3f4a5b6c-7d8e-9f0a-1b2c-3d4e5f6a7b8d,Bob,White,bob.white@example.com,555-333-4444,1,FALSE
+4a5b6c7d-8e9f-0a1b-2c3d-4e5f6a7b8c9e,Carol,Davis,carol.davis@example.com,555-555-6666,2,TRUE

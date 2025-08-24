@@ -1,0 +1,8 @@
+ID,Title,Author,ISBN,Genre_code,PublicationYear,TotalCopies
+0e6c8b9a-1c3d-4e5f-6a7b-8c9d0e1f2a3b,The Midnight Library,Matt Haig,978-0525559474,FIC,2020,5
+1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d,Dune,Frank Herbert,978-0441013593,SCI_FI,1965,3
+2d3e4f5a-6b7c-8d9e-0f1a-2b3c4d5e6f7a,Project Hail Mary,Andy Weir,978-0593135204,SCI_FI,2021,4
+3f4a5b6c-7d8e-9f0a-1b2c-3d4e5f6a7b8c,The Hobbit,J.R.R. Tolkien,978-0345339683,FAN,1937,6
+4a5b6c7d-8e9f-0a1b-2c3d-4e5f6a7b8c9d,Sapiens: A Brief History of Humankind,Yuval Noah Harari,978-0062316097,HIS,2011,2
+5b6c7d8e-9f0a-1b2c-3d4e-5f6a7b8c9d0e,Becoming,Michelle Obama,978-1524763138,BIO,2018,3
+6c7d8e9f-0a1b-2c3d-4e5f-6a7b8c9d0e1f,Foundation,Isaac Asimov,978-0553803717,SCI_FI,1951,4

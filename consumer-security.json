@@ -1,0 +1,7 @@
+{
+  "xsappname": "libraryjobconsumer",
+  "tenant-mode": "dedicated",
+  "description": "Security profile for consumer application - Job Scheduler",
+  "authorities":["$ACCEPT_GRANTED_AUTHORITIES"]
+  
+}

@@ -1,0 +1,2 @@
+sap.ui.define(["sap/fe/core/AppComponent"],function(e){"use strict";return e.extend("library.userborrowings.userborrowings.Component",{metadata:{manifest:"json"}})});
+//# sourceMappingURL=Component.js.map
